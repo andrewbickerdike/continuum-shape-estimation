@@ -1,0 +1,11 @@
+mujoco>=3.0
+torch>=2.0
+torchvision
+numpy
+scipy
+opencv-python-headless
+matplotlib
+transformers
+peft
+tqdm
+tensorboard
